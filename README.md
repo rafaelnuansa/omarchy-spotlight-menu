@@ -2,7 +2,11 @@
 
 A macOS Spotlight-style take on the Omarchy menu. It replaces the built-in menu while enabled.
 
-![Preview](preview.png)
+![Search bar with round buttons](screenshots/search.png)
+
+![Results grouped by section](screenshots/results.png)
+
+![Settings](screenshots/settings.png)
 
 - Opens as a single search bar; results are grouped under Applications, Actions and Menus
 - Round shortcut buttons beside the search bar: Applications, Files, Actions, Emoji (off by default), Settings
