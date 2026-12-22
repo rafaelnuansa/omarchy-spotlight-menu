@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "rafael.menu",
+  "name": "Spotlight Menu",
+  "version": "1.0.0",
+  "author": "rafaelnuansa",
+  "description": "Spotlight-style Omarchy menu: section titles, round shortcut buttons, list or grid view and a settings dialog",
+  "kinds": [
+    "menu",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "menu": "Menu.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Spotlight Menu",
+    "description": "Opens the Spotlight-style menu",
+    "category": "Compositor",
+    "allowMultiple": false
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.menu"
+  },
+  "license": "MIT"
+}
